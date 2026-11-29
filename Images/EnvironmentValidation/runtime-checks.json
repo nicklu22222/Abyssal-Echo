@@ -1,0 +1,206 @@
+[
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS occlusion shader retained and initialised\n",
+    "timestamp": "2026-10-05T13:37:56.555Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 1 dry baseline\n",
+    "timestamp": "2026-10-05T13:37:56.557Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS leak raises only its own room\n",
+    "timestamp": "2026-10-05T13:37:57.756Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS sealed leak stops incoming water\n",
+    "timestamp": "2026-10-05T13:37:58.058Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS powered pump lowers water\n",
+    "timestamp": "2026-10-05T13:37:59.062Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS actual walk 3.00 m/s; knee ×0.60, chest ×0.30\n",
+    "timestamp": "2026-10-05T13:38:02.385Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS head submersion and O2 multiplier\n",
+    "timestamp": "2026-10-05T13:38:02.388Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 1 lower corridor x=8.40\n",
+    "timestamp": "2026-10-05T13:38:07.992Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 1 upper corridor x=8.40\n",
+    "timestamp": "2026-10-05T13:38:13.596Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 3 lower corridor x=8.16\n",
+    "timestamp": "2026-10-05T13:38:22.601Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 2 blocks both doors on two lanes\n",
+    "timestamp": "2026-10-05T13:38:22.601Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 2 ladder 2 disabled\n",
+    "timestamp": "2026-10-05T13:38:22.601Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Run 3 knee water and ladder 3 closure\n",
+    "timestamp": "2026-10-05T13:38:22.601Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_01 is selectable from the lower landing\n",
+    "timestamp": "2026-10-05T13:38:22.903Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_01 ascent stays on upper deck y=3.68\n",
+    "timestamp": "2026-10-05T13:38:25.521Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_01 is selectable from the upper landing\n",
+    "timestamp": "2026-10-05T13:38:25.521Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_01 descent lands on lower deck y=0.08\n",
+    "timestamp": "2026-10-05T13:38:28.037Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_02 is selectable from the lower landing\n",
+    "timestamp": "2026-10-05T13:38:28.340Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_02 ascent stays on upper deck y=3.68\n",
+    "timestamp": "2026-10-05T13:38:30.953Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_02 is selectable from the upper landing\n",
+    "timestamp": "2026-10-05T13:38:30.953Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_02 descent lands on lower deck y=0.08\n",
+    "timestamp": "2026-10-05T13:38:33.463Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_03 is selectable from the lower landing\n",
+    "timestamp": "2026-10-05T13:38:33.765Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_03 ascent stays on upper deck y=3.68\n",
+    "timestamp": "2026-10-05T13:38:36.379Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_03 is selectable from the upper landing\n",
+    "timestamp": "2026-10-05T13:38:36.379Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS Ladder_03 descent lands on lower deck y=0.08\n",
+    "timestamp": "2026-10-05T13:38:38.892Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS LEAK_01 is reachable/selectable\n",
+    "timestamp": "2026-10-05T13:38:39.200Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS LEAK_02 is reachable/selectable\n",
+    "timestamp": "2026-10-05T13:38:39.498Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS LEAK_03 is reachable/selectable\n",
+    "timestamp": "2026-10-05T13:38:39.801Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS LEAK_04 is reachable/selectable\n",
+    "timestamp": "2026-10-05T13:38:40.104Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS repair release cancels without sealing\n",
+    "timestamp": "2026-10-05T13:38:41.409Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS moving cancels repair\n",
+    "timestamp": "2026-10-05T13:38:41.659Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS three-second repair seals leak\n",
+    "timestamp": "2026-10-05T13:38:44.861Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_CHECK: PASS SUITE COMPLETE\n",
+    "timestamp": "2026-10-05T13:38:44.861Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  },
+  {
+    "level": "log",
+    "message": "ENVIRONMENT_RUNTIME_SUITE_COMPLETE: failures=0, fps=214\n",
+    "timestamp": "2026-10-05T13:38:44.862Z",
+    "url": "http://127.0.0.1:8766/Build/EnvironmentValidationWebGL.framework.js"
+  }
+]
